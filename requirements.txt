@@ -1,0 +1,12 @@
+# Temel
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+
+# Adım 3-7 (graf, model, eğitim): GEREKLİ
+torch              # kurulum komutu için pytorch.org adresindeki seçiciyi kullanın
+
+# Adım 4 (BERT ile MoA embedding): yalnızca --encoder hf kullanacaksanız
+transformers

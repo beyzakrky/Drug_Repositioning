@@ -1,0 +1,81 @@
+{
+  "seed": 42,
+  "n_folds": 10,
+  "n_drugs": 593,
+  "n_diseases": 313,
+  "n_positive": 1933,
+  "n_negative_unlabeled": 183676,
+  "assoc_was_transposed": true,
+  "folds": [
+    {
+      "fold": 0,
+      "test_pos": 194,
+      "test_neg": 18368,
+      "drugs_without_train_assoc": 23,
+      "diseases_without_train_assoc": 5
+    },
+    {
+      "fold": 1,
+      "test_pos": 194,
+      "test_neg": 18368,
+      "drugs_without_train_assoc": 19,
+      "diseases_without_train_assoc": 10
+    },
+    {
+      "fold": 2,
+      "test_pos": 194,
+      "test_neg": 18368,
+      "drugs_without_train_assoc": 23,
+      "diseases_without_train_assoc": 12
+    },
+    {
+      "fold": 3,
+      "test_pos": 193,
+      "test_neg": 18368,
+      "drugs_without_train_assoc": 20,
+      "diseases_without_train_assoc": 7
+    },
+    {
+      "fold": 4,
+      "test_pos": 193,
+      "test_neg": 18368,
+      "drugs_without_train_assoc": 11,
+      "diseases_without_train_assoc": 11
+    },
+    {
+      "fold": 5,
+      "test_pos": 193,
+      "test_neg": 18368,
+      "drugs_without_train_assoc": 18,
+      "diseases_without_train_assoc": 11
+    },
+    {
+      "fold": 6,
+      "test_pos": 193,
+      "test_neg": 18367,
+      "drugs_without_train_assoc": 14,
+      "diseases_without_train_assoc": 11
+    },
+    {
+      "fold": 7,
+      "test_pos": 193,
+      "test_neg": 18367,
+      "drugs_without_train_assoc": 26,
+      "diseases_without_train_assoc": 15
+    },
+    {
+      "fold": 8,
+      "test_pos": 193,
+      "test_neg": 18367,
+      "drugs_without_train_assoc": 19,
+      "diseases_without_train_assoc": 10
+    },
+    {
+      "fold": 9,
+      "test_pos": 193,
+      "test_neg": 18367,
+      "drugs_without_train_assoc": 13,
+      "diseases_without_train_assoc": 10
+    }
+  ]
+}

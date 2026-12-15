@@ -1,0 +1,154 @@
+{
+  "shapes": {
+    "drug_sim": [
+      593,
+      593
+    ],
+    "disease_sim": [
+      313,
+      313
+    ],
+    "assoc": [
+      313,
+      593
+    ]
+  },
+  "association_orientation": "disease_x_drug",
+  "association_stats": {
+    "n_positive": 1933,
+    "density": 0.010414365682698577,
+    "drug_degree_min": 1,
+    "drug_degree_median": 2.0,
+    "drug_degree_max": 22,
+    "disease_degree_min": 1,
+    "disease_degree_median": 4.0,
+    "disease_degree_max": 84
+  },
+  "counts": {
+    "ok": 20,
+    "warning": 1,
+    "error": 0
+  },
+  "items": [
+    {
+      "level": "OK",
+      "message": "DrugSim.csv okundu, boyut: (593, 593)"
+    },
+    {
+      "level": "OK",
+      "message": "DiseaseSim.csv okundu, boyut: (313, 313)"
+    },
+    {
+      "level": "OK",
+      "message": "DiDrA.csv okundu, boyut: (313, 593)"
+    },
+    {
+      "level": "OK",
+      "message": "Kare matris: 593 x 593"
+    },
+    {
+      "level": "OK",
+      "message": "Tüm değerler sonlu (NaN/inf yok)"
+    },
+    {
+      "level": "OK",
+      "message": "Matris simetrik"
+    },
+    {
+      "level": "OK",
+      "message": "Köşegen (kendi kendine benzerlik) hep 1"
+    },
+    {
+      "level": "OK",
+      "message": "Değer aralığı [0, 1] içinde (min=0.0000, max=1.0000)"
+    },
+    {
+      "level": "BILGI",
+      "message": "Köşegen dışı sıfır oranı: 0.000"
+    },
+    {
+      "level": "BILGI",
+      "message": "Köşegen dışı ortalama benzerlik: 0.1852"
+    },
+    {
+      "level": "OK",
+      "message": "İzole düğüm yok"
+    },
+    {
+      "level": "OK",
+      "message": "Kare matris: 313 x 313"
+    },
+    {
+      "level": "OK",
+      "message": "Tüm değerler sonlu (NaN/inf yok)"
+    },
+    {
+      "level": "OK",
+      "message": "Matris simetrik"
+    },
+    {
+      "level": "OK",
+      "message": "Köşegen (kendi kendine benzerlik) hep 1"
+    },
+    {
+      "level": "OK",
+      "message": "Değer aralığı [0, 1] içinde (min=0.0000, max=1.0000)"
+    },
+    {
+      "level": "BILGI",
+      "message": "Köşegen dışı sıfır oranı: 0.224"
+    },
+    {
+      "level": "BILGI",
+      "message": "Köşegen dışı ortalama benzerlik: 0.0957"
+    },
+    {
+      "level": "OK",
+      "message": "İzole düğüm yok"
+    },
+    {
+      "level": "OK",
+      "message": "İlaç=593, hastalık=313 (README ile aynı)"
+    },
+    {
+      "level": "OK",
+      "message": "Matris ikili (yalnızca 0 ve 1)"
+    },
+    {
+      "level": "UYARI",
+      "message": "Matris (313, 593) boyutunda: satır=HASTALIK, sütun=İLAÇ. FDataset README'si 593x313 (ilaç x hastalık) diyor. data_preprocessing.py bunu otomatik transpoze eder."
+    },
+    {
+      "level": "OK",
+      "message": "Bilinen ilişki sayısı README ile aynı: 1933"
+    },
+    {
+      "level": "BILGI",
+      "message": "Yoğunluk: 1.0414% (yani %98.96 seyrek)"
+    },
+    {
+      "level": "BILGI",
+      "message": "İlaç başına ilişki   -> min=1, medyan=2, max=22"
+    },
+    {
+      "level": "BILGI",
+      "message": "Hastalık başına ilişki -> min=1, medyan=4, max=84"
+    },
+    {
+      "level": "OK",
+      "message": "Hiç ilişkisi olmayan ilaç yok"
+    },
+    {
+      "level": "OK",
+      "message": "Hiç ilişkisi olmayan hastalık yok"
+    },
+    {
+      "level": "BILGI",
+      "message": "Yalnızca 1 ilişkisi olan ilaç sayısı: 171"
+    },
+    {
+      "level": "BILGI",
+      "message": "Yalnızca 1-2 ilişkisi olan ilaç sayısı: 303"
+    }
+  ]
+}
