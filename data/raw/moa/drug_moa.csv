@@ -1,0 +1,465 @@
+idx,drugbank_id,name,moa_text
+2,DB00014,Goserelin,Agonist of Gonadotropin-releasing hormone receptor.
+4,DB00035,Desmopressin,Agonist of Vasopressin V2 receptor.
+7,DB00104,Octreotide,"Agonist of Somatostatin receptor type 2, Somatostatin receptor type 3, Somatostatin receptor type 5, Somatostatin receptor type 4, Somatostatin receptor type 1."
+14,DB00136,Calcitriol,Agonist of Vitamin D3 receptor.
+16,DB00153,Ergocalciferol,Agonist of Vitamin D3 receptor.
+23,DB00175,Pravastatin,Inhibitor of 3-hydroxy-3-methylglutaryl-coenzyme A reductase.
+24,DB00176,Fluvoxamine,Inhibitor of Sodium-dependent serotonin transporter.
+25,DB00177,Valsartan,Antagonist of Type-1 angiotensin II receptor.
+26,DB00178,Ramipril,Inhibitor of Angiotensin-converting enzyme.
+28,DB00180,Flunisolide,Agonist of Glucocorticoid receptor.
+29,DB00181,Baclofen,Agonist of GABA-B receptor.
+31,DB00186,Lorazepam,Positive allosteric modulator of GABA-A receptor alpha-1/beta-3/gamma-2.
+32,DB00187,Esmolol,Antagonist of Beta-1 adrenergic receptor.
+33,DB00188,Bortezomib,"Inhibitor of Proteasome subunit alpha type-1, Proteasome subunit beta type-8, Proteasome subunit beta type-1, Proteasome subunit beta type-2, Proteasome subunit beta type-5."
+34,DB00190,Carbidopa,Inhibitor of Aromatic-L-amino-acid decarboxylase.
+35,DB00191,Phentermine,Inhibitor of Sodium-dependent noradrenaline transporter.
+36,DB00193,Tramadol,Agonist of Mu-type opioid receptor.
+37,DB00195,Betaxolol,Antagonist of Beta-1 adrenergic receptor.
+39,DB00201,Caffeine,"Antagonist of Adenosine receptor A2a, Adenosine receptor A1, Adenosine receptor A2b."
+40,DB00203,Sildenafil,"Inhibitor of cGMP-specific 3',5'-cyclic phosphodiesterase."
+41,DB00204,Dofetilide,Blocker of Potassium voltage-gated channel subfamily H member 2.
+42,DB00206,Reserpine,Inhibitor of Synaptic vesicular amine transporter.
+43,DB00208,Ticlopidine,Antagonist of P2Y purinoceptor 12.
+44,DB00210,Adapalene,"Agonist of Retinoic acid receptor beta, Retinoic acid receptor gamma."
+45,DB00211,Midodrine,Agonist of Alpha-1A adrenergic receptor.
+46,DB00213,Pantoprazole,Inhibitor of Potassium-transporting ATPase.
+48,DB00215,Citalopram,Inhibitor of Sodium-dependent serotonin transporter.
+49,DB00216,Eletriptan,"Agonist of 5-hydroxytryptamine receptor 1B, 5-hydroxytryptamine receptor 1D."
+50,DB00218,Moxifloxacin,"Inhibitor of Topoisomerase IV, DNA gyrase."
+51,DB00221,Isoetarine,Agonist of Beta-2 adrenergic receptor.
+52,DB00222,Glimepiride,"Blocker of Sulfonylurea receptor 1, Kir6.2."
+53,DB00226,Guanadrel,Substrate of Sodium-dependent noradrenaline transporter.
+54,DB00227,Lovastatin,Inhibitor of 3-hydroxy-3-methylglutaryl-coenzyme A reductase.
+55,DB00230,Pregabalin,"Modulator of Voltage-dependent calcium channel subunit alpha-2/delta-1, Voltage-dependent calcium channel subunit alpha-2/delta-2."
+58,DB00241,Butalbital,Positive allosteric modulator of GABA-A receptor alpha-1/beta-3/gamma-2.
+60,DB00244,Mesalazine,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1, Arachidonate 5-lipoxygenase. Agonist of Peroxisome proliferator-activated receptor gamma."
+61,DB00245,Benzatropine,Antagonist of Muscarinic acetylcholine receptor M1.
+62,DB00246,Ziprasidone,"Antagonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 2A."
+63,DB00248,Cabergoline,Agonist of D(2) dopamine receptor.
+64,DB00252,Phenytoin,"Blocker of Sodium channel protein type 5 subunit alpha, Sodium channel protein type 1 subunit alpha, Sodium channel protein type 2 subunit alpha, Sodium channel protein type 3 subunit alpha, Sodium channel protein type 4 subunit alpha, Sodium channel protein type 8 subunit alpha, Sodium channel protein type 9 subunit alpha."
+65,DB00255,Diethylstilbestrol,Agonist of Estrogen receptor.
+66,DB00257,Clotrimazole,Inhibitor of Lanosterol 14-alpha demethylase.
+67,DB00262,Carmustine,"Inhibitor of Glutathione reductase, mitochondrial."
+68,DB00264,Metoprolol,Antagonist of Beta-1 adrenergic receptor.
+69,DB00268,Ropinirole,Agonist of D(2) dopamine receptor.
+70,DB00270,Isradipine,"Gating inhibitor of Voltage-dependent L-type calcium channel subunit alpha-1C, Voltage-dependent L-type calcium channel subunit alpha-1D."
+71,DB00273,Topiramate,"Blocker of Sodium channel protein type 5 subunit alpha, Sodium channel protein type 1 subunit alpha. Inhibitor of Carbonic anhydrase 2, Carbonic anhydrase 4. Positive modulator of GABA-A receptor alpha-1/beta-2/gamma-2. Antagonist of Glutamate receptor ionotropic kainate, Glutamate receptor ionotropic AMPA."
+73,DB00277,Theophylline,"Antagonist of Adenosine receptor A2a, Adenosine receptor A1, Adenosine receptor A2b. Inhibitor of cGMP-inhibited 3',5'-cyclic phosphodiesterase A, cAMP-specific 3',5'-cyclic phosphodiesterase 4A."
+74,DB00278,Argatroban,Inhibitor of Prothrombin.
+75,DB00279,Liothyronine,"Agonist of Thyroid hormone receptor alpha, Thyroid hormone receptor beta."
+76,DB00280,Disopyramide,Blocker of Sodium channel protein type 5 subunit alpha.
+77,DB00281,Lidocaine,"Blocker of Sodium channel protein type 5 subunit alpha, Sodium channel protein type 2 subunit alpha, Sodium channel protein type 3 subunit alpha, Sodium channel protein type 4 subunit alpha, Sodium channel protein type 9 subunit alpha, Sodium channel protein type 10 subunit alpha."
+79,DB00284,Acarbose,"Inhibitor of Maltase-glucoamylase, intestinal, Pancreatic alpha-amylase."
+80,DB00285,Venlafaxine,"Inhibitor of Sodium-dependent serotonin transporter, Sodium-dependent noradrenaline transporter."
+81,DB00286,Conjugated Estrogens,"Agonist of Estrogen receptor, Estrogen receptor beta."
+82,DB00287,Travoprost,Agonist of Prostaglandin F2-alpha receptor.
+83,DB00289,Atomoxetine,Inhibitor of Sodium-dependent noradrenaline transporter.
+85,DB00295,Morphine,Agonist of Mu-type opioid receptor.
+86,DB00297,Bupivacaine,Blocker of Sodium channel protein type 4 subunit alpha.
+87,DB00302,Tranexamic Acid,Inhibitor of Plasminogen.
+88,DB00304,Desogestrel,Agonist of Progesterone receptor.
+90,DB00307,Bexarotene,"Agonist of Retinoic acid receptor RXR-alpha, Retinoic acid receptor RXR-beta, Retinoic acid receptor RXR-gamma."
+93,DB00313,Valproic Acid,"Inhibitor of Succinate-semialdehyde dehydrogenase, mitochondrial."
+94,DB00315,Zolmitriptan,"Agonist of 5-hydroxytryptamine receptor 1B, 5-hydroxytryptamine receptor 1D."
+96,DB00318,Codeine,Agonist of Mu-type opioid receptor.
+97,DB00320,Dihydroergotamine,Agonist of 5-hydroxytryptamine receptor 1D.
+98,DB00321,Amitriptyline,"Inhibitor of Sodium-dependent serotonin transporter, Sodium-dependent noradrenaline transporter."
+99,DB00323,Tolcapone,Inhibitor of Catechol O-methyltransferase.
+100,DB00324,Fluorometholone,Agonist of Glucocorticoid receptor.
+101,DB00325,Nitroprusside,Activator of Soluble guanylate cyclase.
+102,DB00327,Hydromorphone,Agonist of Mu-type opioid receptor.
+103,DB00328,Indomethacin,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+104,DB00331,Metformin,Inhibitor of Mitochondrial complex I (NADH dehydrogenase).
+106,DB00333,Methadone,Agonist of Mu-type opioid receptor.
+107,DB00334,Olanzapine,"Antagonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 2A."
+108,DB00335,Atenolol,Antagonist of Beta-1 adrenergic receptor.
+109,DB00337,Pimecrolimus,Inhibitor of Peptidyl-prolyl cis-trans isomerase FKBP1A.
+110,DB00338,Omeprazole,Inhibitor of Potassium-transporting ATPase.
+112,DB00343,Diltiazem,Blocker of Voltage-dependent L-type calcium channel subunit alpha-1C.
+113,DB00346,Alfuzosin,"Antagonist of Alpha-1A adrenergic receptor, Alpha-1D adrenergic receptor, Alpha-1B adrenergic receptor."
+114,DB00350,Minoxidil,"Opener of Sulfonylurea receptor 2, Kir6.2."
+115,DB00351,Megestrol acetate,Agonist of Progesterone receptor.
+117,DB00353,Methylergometrine,Antagonist of D(1A) dopamine receptor.
+118,DB00354,Buclizine,Antagonist of Histamine H1 receptor.
+119,DB00356,Chlorzoxazone,Opener of Calcium-activated potassium channel subunit alpha-1.
+120,DB00357,Aminoglutethimide,"Inhibitor of Aromatase, Cholesterol side-chain cleavage enzyme, mitochondrial."
+121,DB00361,Vinorelbine,Inhibitor of Tubulin beta.
+122,DB00363,Clozapine,"Antagonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 2A."
+123,DB00364,Sucralfate,Inhibitor of Pepsin A-5.
+124,DB00366,Doxylamine,Antagonist of Histamine H1 receptor.
+125,DB00367,Levonorgestrel,Agonist of Progesterone receptor.
+126,DB00368,Norepinephrine,"Agonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor, Alpha-2A adrenergic receptor, Alpha-1A adrenergic receptor, Alpha-2C adrenergic receptor, Alpha-1D adrenergic receptor, Alpha-1B adrenergic receptor."
+127,DB00371,Meprobamate,"Agonist of GABA-A receptor alpha-2/beta-3/gamma-2, GABA-A receptor alpha-3/beta-3/gamma-2, GABA-A receptor alpha-5/beta-3/gamma-2, GABA-A receptor alpha-1/beta-3/gamma-2."
+128,DB00373,Timolol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+129,DB00374,Treprostinil,Agonist of Prostacyclin receptor.
+130,DB00376,Trihexyphenidyl,Antagonist of Muscarinic acetylcholine receptor M1.
+131,DB00379,Mexiletine,"Blocker of Sodium channel protein type 5 subunit alpha, Sodium channel protein type 2 subunit alpha, Sodium channel protein type 4 subunit alpha, Sodium channel protein type 9 subunit alpha, Sodium channel protein type 10 subunit alpha."
+133,DB00381,Amlodipine,"Blocker of Voltage-dependent L-type calcium channel subunit alpha-1C, Voltage-dependent L-type calcium channel subunit alpha-1D."
+135,DB00384,Triamterene,"Blocker of Amiloride-sensitive sodium channel, ENaC."
+136,DB00385,Valrubicin,Inhibitor of DNA topoisomerase 2-alpha.
+137,DB00387,Procyclidine,Antagonist of Muscarinic acetylcholine receptor M1.
+138,DB00388,Phenylephrine,"Agonist of Alpha-1A adrenergic receptor, Alpha-1D adrenergic receptor, Alpha-1B adrenergic receptor."
+139,DB00390,Digoxin,Inhibitor of Sodium/potassium-transporting ATPase.
+140,DB00393,Nimodipine,"Blocker of Voltage-dependent L-type calcium channel subunit alpha-1C, Voltage-dependent L-type calcium channel subunit alpha-1D."
+142,DB00396,Progesterone,Agonist of Progesterone receptor.
+143,DB00397,Phenylpropanolamine,Agonist of Alpha-1A adrenergic receptor.
+144,DB00398,Sorafenib,"Inhibitor of Platelet-derived growth factor receptor beta, Mast/stem cell growth factor receptor Kit, RAF proto-oncogene serine/threonine-protein kinase, Serine/threonine-protein kinase B-raf, Receptor-type tyrosine-protein kinase FLT3, Proto-oncogene tyrosine-protein kinase receptor Ret, Vascular endothelial growth factor receptor 1, Vascular endothelial growth factor receptor 2."
+146,DB00401,Nisoldipine,Gating inhibitor of Voltage-dependent L-type calcium channel subunit alpha-1C. Blocker of Voltage-dependent L-type calcium channel subunit alpha-1D.
+147,DB00404,Alprazolam,"Positive allosteric modulator of GABA-A receptor alpha-1/beta-2/gamma-2, GABA-A receptor alpha-2/beta-3/gamma-2, GABA-A receptor alpha-3/beta-3/gamma-2, GABA-A receptor alpha-5/beta-3/gamma-2."
+149,DB00408,Loxapine,"Antagonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 2A."
+150,DB00412,Rosiglitazone,Agonist of Peroxisome proliferator-activated receptor gamma.
+151,DB00413,Pramipexole,Agonist of D(2) dopamine receptor.
+153,DB00419,Miglustat,Inhibitor of Ceramide glucosyltransferase.
+154,DB00421,Spironolactone,Antagonist of Mineralocorticoid receptor.
+155,DB00422,Methylphenidate,"Inhibitor of Sodium-dependent noradrenaline transporter, Sodium-dependent dopamine transporter."
+156,DB00424,Hyoscyamine,"Antagonist of Muscarinic acetylcholine receptor M1, Muscarinic acetylcholine receptor M2, Muscarinic acetylcholine receptor M3."
+158,DB00433,Prochlorperazine,"Antagonist of D(2) dopamine receptor, D(3) dopamine receptor."
+159,DB00434,Cyproheptadine,Antagonist of Histamine H1 receptor.
+160,DB00436,Bendroflumethiazide,Inhibitor of Solute carrier family 12 member 3.
+161,DB00437,Allopurinol,Inhibitor of Xanthine dehydrogenase/oxidase.
+162,DB00440,Trimethoprim,Inhibitor of Dihydrofolate reductase.
+163,DB00441,Gemcitabine,"Inhibitor of Ribonucleoside-diphosphate reductase large subunit, Ribonucleoside-diphosphate reductase subunit M2, DNA polymerase (alpha/delta/epsilon)."
+164,DB00443,Betamethasone,Agonist of Glucocorticoid receptor.
+165,DB00444,Teniposide,Inhibitor of DNA topoisomerase 2-alpha.
+167,DB00448,Lansoprazole,Inhibitor of Potassium-transporting ATPase.
+169,DB00451,Levothyroxine,"Agonist of Thyroid hormone receptor alpha, Thyroid hormone receptor beta."
+170,DB00454,Pethidine,Agonist of Mu-type opioid receptor.
+171,DB00457,Prazosin,"Inverse agonist of Alpha-1A adrenergic receptor, Alpha-1D adrenergic receptor, Alpha-1B adrenergic receptor."
+172,DB00458,Imipramine,"Inhibitor of Sodium-dependent serotonin transporter, Sodium-dependent noradrenaline transporter."
+173,DB00461,Nabumetone,Inhibitor of Prostaglandin G/H synthase 2.
+175,DB00465,Ketorolac,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+177,DB00470,Dronabinol,Agonist of Cannabinoid receptor 1.
+178,DB00471,Montelukast,Antagonist of Cysteinyl leukotriene receptor 1.
+179,DB00472,Fluoxetine,Inhibitor of Sodium-dependent serotonin transporter.
+180,DB00475,Chlordiazepoxide,"Positive allosteric modulator of GABA-A receptor alpha-1/beta-2/gamma-2, GABA-A receptor alpha-2/beta-3/gamma-2, GABA-A receptor alpha-3/beta-3/gamma-2, GABA-A receptor alpha-5/beta-3/gamma-2."
+181,DB00476,Duloxetine,"Inhibitor of Sodium-dependent serotonin transporter, Sodium-dependent noradrenaline transporter."
+182,DB00477,Chlorpromazine,Antagonist of D(2) dopamine receptor.
+183,DB00480,Lenalidomide,Modulator of Protein cereblon.
+184,DB00481,Raloxifene,Antagonist of Estrogen receptor. Modulator of Estrogen receptor beta.
+185,DB00482,Celecoxib,Inhibitor of Prostaglandin G/H synthase 2.
+186,DB00484,Brimonidine,"Agonist of Alpha-2A adrenergic receptor, Alpha-2B adrenergic receptor, Alpha-2C adrenergic receptor."
+187,DB00489,Sotalol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor. Blocker of Potassium voltage-gated channel subfamily H member 2."
+188,DB00490,Buspirone,Partial agonist of 5-hydroxytryptamine receptor 1A.
+189,DB00491,Miglitol,"Inhibitor of Maltase-glucoamylase, intestinal, Lysosomal alpha-glucosidase."
+190,DB00492,Fosinopril,Inhibitor of Angiotensin-converting enzyme.
+191,DB00494,Entacapone,Inhibitor of Catechol O-methyltransferase.
+192,DB00497,Oxycodone,Agonist of Mu-type opioid receptor.
+193,DB00499,Flutamide,Antagonist of Androgen receptor.
+194,DB00500,Tolmetin,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+195,DB00501,Cimetidine,Antagonist of Histamine H2 receptor.
+196,DB00502,Haloperidol,Inverse agonist of D(2) dopamine receptor.
+197,DB00508,Triflupromazine,Antagonist of D(2) dopamine receptor.
+201,DB00519,Trandolapril,Inhibitor of Angiotensin-converting enzyme.
+202,DB00521,Carteolol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+203,DB00523,Alitretinoin,"Agonist of Retinoic acid receptor alpha, Retinoic acid receptor RXR-alpha, Retinoic acid receptor RXR-beta, Retinoic acid receptor RXR-gamma, Retinoic acid receptor beta, Retinoic acid receptor gamma."
+204,DB00524,Metolazone,Inhibitor of Solute carrier family 12 member 3.
+205,DB00527,Cinchocaine,"Blocker of Sodium channel protein type 5 subunit alpha, Sodium channel protein type 10 subunit alpha."
+206,DB00530,Erlotinib,Inhibitor of Epidermal growth factor receptor.
+209,DB00535,Cefdinir,Inhibitor of Bacterial penicillin-binding protein.
+210,DB00536,Guanidine,Blocker of Voltage-gated potassium channel.
+211,DB00537,Ciprofloxacin,Inhibitor of DNA gyrase subunit A.
+212,DB00540,Nortriptyline,"Inhibitor of Sodium-dependent serotonin transporter, Sodium-dependent noradrenaline transporter."
+213,DB00541,Vincristine,Inhibitor of Tubulin beta.
+214,DB00542,Benazepril,Inhibitor of Angiotensin-converting enzyme.
+215,DB00544,Fluorouracil,Inhibitor of Thymidylate synthase.
+216,DB00545,Pyridostigmine,Inhibitor of Acetylcholinesterase.
+217,DB00547,Desoximetasone,Agonist of Glucocorticoid receptor.
+219,DB00549,Zafirlukast,Antagonist of Cysteinyl leukotriene receptor 1.
+220,DB00550,Propylthiouracil,"Inhibitor of Thyroid peroxidase, Type I iodothyronine deiodinase."
+221,DB00552,Pentostatin,Inhibitor of Adenosine deaminase.
+222,DB00554,Piroxicam,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+223,DB00555,Lamotrigine,"Blocker of Sodium channel protein type 5 subunit alpha, Sodium channel protein type 1 subunit alpha, Sodium channel protein type 2 subunit alpha, Sodium channel protein type 3 subunit alpha, Sodium channel protein type 4 subunit alpha, Sodium channel protein type 8 subunit alpha, Sodium channel protein type 9 subunit alpha, Sodium channel protein type 10 subunit alpha."
+224,DB00557,Hydroxyzine,Antagonist of Histamine H1 receptor.
+225,DB00559,Bosentan,"Antagonist of Endothelin-1 receptor, Endothelin B receptor."
+226,DB00563,Methotrexate,Inhibitor of Dihydrofolate reductase.
+227,DB00564,Carbamazepine,"Blocker of Sodium channel protein type 5 subunit alpha, Sodium channel protein type 4 subunit alpha, Sodium channel protein type 9 subunit alpha."
+229,DB00570,Vinblastine,Inhibitor of Tubulin beta.
+230,DB00571,Propranolol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+231,DB00572,Atropine,"Antagonist of Muscarinic acetylcholine receptor M1, Muscarinic acetylcholine receptor M2, Muscarinic acetylcholine receptor M3."
+232,DB00573,Fenoprofen,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+233,DB00575,Clonidine,"Agonist of Alpha-2A adrenergic receptor, Alpha-2B adrenergic receptor, Alpha-2C adrenergic receptor."
+236,DB00584,Enalapril,Inhibitor of Angiotensin-converting enzyme.
+237,DB00585,Nizatidine,Antagonist of Histamine H2 receptor.
+238,DB00586,Diclofenac,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+239,DB00588,Fluticasone Propionate,Agonist of Glucocorticoid receptor.
+240,DB00590,Doxazosin,"Antagonist of Alpha-1A adrenergic receptor, Alpha-1D adrenergic receptor, Alpha-1B adrenergic receptor."
+241,DB00591,Fluocinolone Acetonide,Agonist of Glucocorticoid receptor.
+242,DB00593,Ethosuximide,Blocker of Voltage-dependent T-type calcium channel subunit alpha-1G.
+243,DB00594,Amiloride,"Blocker of Amiloride-sensitive sodium channel, ENaC."
+245,DB00598,Labetalol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+247,DB00604,Cisapride,Agonist of 5-hydroxytryptamine receptor 4.
+248,DB00605,Sulindac,Inhibitor of Prostaglandin G/H synthase 2.
+250,DB00611,Butorphanol,"Partial agonist of Mu-type opioid receptor, Kappa-type opioid receptor."
+251,DB00612,Bisoprolol,Antagonist of Beta-1 adrenergic receptor.
+252,DB00619,Imatinib,"Inhibitor of Platelet-derived growth factor receptor beta, Tyrosine-protein kinase ABL1, Mast/stem cell growth factor receptor Kit."
+253,DB00620,Triamcinolone,Agonist of Glucocorticoid receptor.
+254,DB00622,Nicardipine,Blocker of Voltage-gated L-type calcium channel.
+255,DB00623,Fluphenazine,Antagonist of D(2) dopamine receptor.
+256,DB00624,Testosterone,Agonist of Androgen receptor.
+259,DB00631,Clofarabine,"Inhibitor of DNA polymerase alpha catalytic subunit, Ribonucleoside-diphosphate reductase large subunit, Ribonucleoside-diphosphate reductase subunit M2."
+260,DB00635,Prednisone,Agonist of Glucocorticoid receptor.
+261,DB00636,Clofibrate,Agonist of Peroxisome proliferator-activated receptor alpha.
+262,DB00637,Astemizole,Antagonist of Histamine H1 receptor.
+263,DB00640,Adenosine,"Agonist of Adenosine receptor A2a, Adenosine receptor A1, Adenosine receptor A2b."
+264,DB00641,Simvastatin,Inhibitor of 3-hydroxy-3-methylglutaryl-coenzyme A reductase.
+265,DB00642,Pemetrexed,"Inhibitor of Thymidylate synthase, Dihydrofolate reductase, Trifunctional purine biosynthetic protein adenosine-3."
+266,DB00644,Gonadorelin,Agonist of Gonadotropin-releasing hormone receptor.
+267,DB00647,Dextropropoxyphene,Agonist of Mu-type opioid receptor.
+270,DB00652,Pentazocine,Modulator of Sigma non-opioid intracellular receptor 1.
+272,DB00654,Latanoprost,Agonist of Prostaglandin F2-alpha receptor.
+273,DB00655,Estrone,Agonist of Estrogen receptor.
+274,DB00657,Mecamylamine,Negative allosteric modulator of Neuronal acetylcholine receptor; alpha3/beta4.
+275,DB00659,Acamprosate,Positive modulator of GABA-A receptor alpha-1/beta-3/gamma-2. Antagonist of Glutamate [NMDA] receptor.
+276,DB00661,Verapamil,"Blocker of Voltage-dependent L-type calcium channel subunit alpha-1C, Voltage-dependent L-type calcium channel subunit alpha-1S."
+277,DB00668,Epinephrine,"Agonist of Beta-2 adrenergic receptor, Alpha-2A adrenergic receptor, Alpha-1A adrenergic receptor, Alpha-2B adrenergic receptor, Alpha-2C adrenergic receptor, Alpha-1D adrenergic receptor, Alpha-1B adrenergic receptor."
+278,DB00669,Sumatriptan,"Agonist of 5-hydroxytryptamine receptor 1B, 5-hydroxytryptamine receptor 1D."
+279,DB00672,Chlorpropamide,"Blocker of Sulfonylurea receptor 1, Kir6.2."
+280,DB00674,Galantamine,Inhibitor of Acetylcholinesterase.
+281,DB00675,Tamoxifen,Modulator of Estrogen receptor.
+282,DB00678,Losartan,Antagonist of Type-1 angiotensin II receptor.
+283,DB00679,Thioridazine,Antagonist of D(2) dopamine receptor.
+284,DB00682,Warfarin,Inhibitor of Vitamin K epoxide reductase complex subunit 1.
+287,DB00691,Moexipril,Inhibitor of Angiotensin-converting enzyme.
+288,DB00692,Phentolamine,"Antagonist of Alpha-2A adrenergic receptor, Alpha-1A adrenergic receptor, Alpha-2B adrenergic receptor, Alpha-2C adrenergic receptor, Alpha-1D adrenergic receptor, Alpha-1B adrenergic receptor."
+289,DB00694,Daunorubicin,Inhibitor of DNA topoisomerase 2-alpha.
+290,DB00695,Furosemide,Inhibitor of Solute carrier family 12 member 1.
+291,DB00696,Ergotamine,Agonist of 5-hydroxytryptamine receptor 1D.
+292,DB00697,Tizanidine,"Agonist of Alpha-2A adrenergic receptor, Alpha-2B adrenergic receptor, Alpha-2C adrenergic receptor."
+293,DB00704,Naltrexone,"Antagonist of Mu-type opioid receptor, Kappa-type opioid receptor, Delta-type opioid receptor."
+297,DB00712,Flurbiprofen,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+298,DB00714,Apomorphine,Agonist of D(2) dopamine receptor.
+299,DB00715,Paroxetine,Inhibitor of Sodium-dependent serotonin transporter.
+302,DB00721,Procaine,Blocker of Sodium channel protein type 10 subunit alpha.
+303,DB00722,Lisinopril,Inhibitor of Angiotensin-converting enzyme.
+304,DB00724,Imiquimod,Agonist of Toll-like receptor 7.
+306,DB00731,Nateglinide,"Blocker of Sulfonylurea receptor 1, Kir6.2."
+307,DB00733,Pralidoxime,Activator of Acetylcholinesterase.
+308,DB00734,Risperidone,"Antagonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 2A."
+309,DB00736,Esomeprazole,Inhibitor of Potassium-transporting ATPase.
+310,DB00741,Hydrocortisone,Agonist of Glucocorticoid receptor.
+311,DB00744,Zileuton,Inhibitor of Arachidonate 5-lipoxygenase.
+312,DB00745,Modafinil,Inhibitor of Sodium-dependent dopamine transporter.
+313,DB00747,Scopolamine,Antagonist of Muscarinic acetylcholine receptor M1.
+314,DB00749,Etodolac,Inhibitor of Prostaglandin G/H synthase 2.
+315,DB00750,Prilocaine,"Blocker of Sodium channel alpha subunits; brain (Types I, II, III)."
+316,DB00754,Ethotoin,Blocker of Sodium channel alpha subunit.
+317,DB00755,Tretinoin,"Agonist of Retinoic acid receptor alpha, Retinoic acid receptor beta, Retinoic acid receptor gamma."
+318,DB00757,Dolasetron,Antagonist of 5-hydroxytryptamine receptor 3A.
+319,DB00758,Clopidogrel,Antagonist of P2Y purinoceptor 12.
+321,DB00762,Irinotecan,Inhibitor of DNA topoisomerase 1.
+326,DB00771,Clidinium,"Antagonist of Muscarinic acetylcholine receptor M1, Muscarinic acetylcholine receptor M3."
+327,DB00773,Etoposide,Inhibitor of DNA topoisomerase 2-alpha.
+328,DB00775,Tirofiban,Inhibitor of Integrin alpha-IIb/beta-3.
+329,DB00776,Oxcarbazepine,Blocker of Sodium channel protein type 5 subunit alpha.
+330,DB00783,Estradiol,Agonist of Estrogen receptor.
+332,DB00788,Naproxen,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+333,DB00790,Perindopril,Inhibitor of Angiotensin-converting enzyme.
+334,DB00794,Primidone,Positive allosteric modulator of GABA-A receptor alpha-1/beta-2/gamma-2.
+335,DB00795,Sulfasalazine,"Inhibitor of Arachidonate 5-lipoxygenase, Cyclooxygenase."
+337,DB00800,Fenoldopam,Agonist of D(1A) dopamine receptor.
+339,DB00806,Pentoxifylline,"Antagonist of Adenosine receptor A2b. Inhibitor of cAMP-specific 3',5'-cyclic phosphodiesterase 4B, cGMP-specific 3',5'-cyclic phosphodiesterase."
+340,DB00808,Indapamide,Inhibitor of Solute carrier family 12 member 3.
+341,DB00810,Biperiden,Antagonist of Muscarinic acetylcholine receptor M1.
+342,DB00813,Fentanyl,Agonist of Mu-type opioid receptor.
+343,DB00814,Meloxicam,Inhibitor of Prostaglandin G/H synthase 2.
+344,DB00816,Orciprenaline,Agonist of Beta-2 adrenergic receptor.
+345,DB00819,Acetazolamide,"Inhibitor of Carbonic anhydrase 2, Carbonic anhydrase 1, Carbonic anhydrase 4, Carbonic anhydrase 12."
+346,DB00820,Tadalafil,"Inhibitor of cGMP-specific 3',5'-cyclic phosphodiesterase."
+347,DB00822,Disulfiram,"Inhibitor of Aldehyde dehydrogenase, mitochondrial."
+348,DB00829,Diazepam,"Positive allosteric modulator of GABA-A receptor alpha-1/beta-2/gamma-2, GABA-A receptor alpha-2/beta-3/gamma-2, GABA-A receptor alpha-3/beta-3/gamma-2, GABA-A receptor alpha-5/beta-3/gamma-2, GABA-A receptor alpha-1/beta-2/gamma-3, GABA-A receptor alpha-1/beta-3/gamma-2, GABA A receptor alpha-3/beta-2/gamma-2, GABA A receptor alpha-3/beta-2/gamma-3."
+349,DB00831,Trifluoperazine,Antagonist of D(2) dopamine receptor.
+350,DB00839,Tolazamide,"Blocker of Sulfonylurea receptor 1, Kir6.2."
+351,DB00843,Donepezil,Inhibitor of Acetylcholinesterase.
+352,DB00844,Nalbuphine,"Agonist of Mu-type opioid receptor, Kappa-type opioid receptor, Delta-type opioid receptor."
+356,DB00852,Pseudoephedrine,Releasing agent of Sodium-dependent noradrenaline transporter.
+358,DB00860,Prednisolone,Agonist of Glucocorticoid receptor.
+359,DB00861,Diflunisal,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+360,DB00863,Ranitidine,Antagonist of Histamine H2 receptor.
+361,DB00864,Tacrolimus,Inhibitor of Peptidyl-prolyl cis-trans isomerase FKBP1A.
+362,DB00865,Benzphetamine,Releasing agent of Sodium-dependent noradrenaline transporter. Inhibitor of Synaptic vesicular amine transporter.
+364,DB00869,Dorzolamide,Inhibitor of Carbonic anhydrase 2.
+365,DB00871,Terbutaline,Agonist of Beta-2 adrenergic receptor.
+366,DB00876,Eprosartan,Antagonist of Type-1 angiotensin II receptor.
+367,DB00880,Chlorothiazide,Inhibitor of Solute carrier family 12 member 3.
+368,DB00881,Quinapril,Inhibitor of Angiotensin-converting enzyme.
+369,DB00882,Clomifene,Modulator of Estrogen receptor.
+370,DB00883,Isosorbide Dinitrate,Activator of Soluble guanylate cyclase.
+372,DB00887,Bumetanide,Inhibitor of Solute carrier family 12 member 1.
+373,DB00889,Granisetron,Antagonist of 5-hydroxytryptamine receptor 3A.
+375,DB00899,Remifentanil,Agonist of Mu-type opioid receptor.
+377,DB00903,Ethacrynic acid,Inhibitor of Solute carrier family 12 member 1.
+378,DB00904,Ondansetron,Antagonist of 5-hydroxytryptamine receptor 3A.
+379,DB00905,Bimatoprost,Agonist of Prostaglandin F2-alpha receptor.
+380,DB00906,Tiagabine,Inhibitor of Sodium- and chloride-dependent GABA transporter 1.
+381,DB00907,Cocaine,Inhibitor of Sodium-dependent dopamine transporter.
+382,DB00908,Quinidine,"Blocker of Sodium channel protein type 5 subunit alpha, Sodium channel alpha subunits; brain (Types I, II, III). Inhibitor of Cytochrome P450 2D6."
+383,DB00909,Zonisamide,Blocker of Sodium channel protein type 1 subunit alpha.
+384,DB00912,Repaglinide,"Blocker of Sulfonylurea receptor 1, Kir6.2."
+385,DB00915,Amantadine,Inhibitor of Matrix protein 2. Blocker of Glutamate [NMDA] receptor.
+386,DB00917,Dinoprostone,"Agonist of Prostaglandin E2 receptor EP1 subtype, Prostaglandin E2 receptor EP3 subtype, Prostaglandin E2 receptor EP2 subtype, Prostaglandin E2 receptor EP4 subtype."
+387,DB00918,Almotriptan,"Agonist of 5-hydroxytryptamine receptor 1B, 5-hydroxytryptamine receptor 1D."
+388,DB00921,Buprenorphine,Partial agonist of Mu-type opioid receptor. Antagonist of Kappa-type opioid receptor.
+389,DB00924,Cyclobenzaprine,Antagonist of 5-hydroxytryptamine receptor 2A.
+390,DB00925,Phenoxybenzamine,"Antagonist of Alpha-2A adrenergic receptor, Alpha-1A adrenergic receptor, Alpha-2B adrenergic receptor."
+391,DB00927,Famotidine,Antagonist of Histamine H2 receptor.
+392,DB00928,Azacitidine,"Inhibitor of DNA (cytosine-5)-methyltransferase 1, DNA (cytosine-5)-methyltransferase 3A."
+393,DB00929,Misoprostol,Agonist of Prostaglandin E2 receptor EP3 subtype.
+394,DB00933,Mesoridazine,"Antagonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 2A."
+396,DB00937,Diethylpropion,"Inhibitor of Sodium-dependent noradrenaline transporter, Sodium-dependent dopamine transporter."
+397,DB00938,Salmeterol,Agonist of Beta-2 adrenergic receptor.
+398,DB00939,Meclofenamic acid,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1, Arachidonate 5-lipoxygenase."
+399,DB00945,Acetylsalicylic acid,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+400,DB00947,Fulvestrant,"Antagonist of Estrogen receptor, Estrogen receptor beta."
+401,DB00949,Felbamate,"Antagonist of Glutamate receptor ionotropic, NMDA 2A, Glutamate receptor ionotropic, NMDA 2B."
+402,DB00952,Naratriptan,"Agonist of 5-hydroxytryptamine receptor 1B, 5-hydroxytryptamine receptor 1D."
+403,DB00953,Rizatriptan,"Agonist of 5-hydroxytryptamine receptor 1B, 5-hydroxytryptamine receptor 1D."
+404,DB00956,Hydrocodone,Agonist of Mu-type opioid receptor.
+405,DB00957,Norgestimate,Agonist of Progesterone receptor.
+407,DB00959,Methylprednisolone,Agonist of Glucocorticoid receptor.
+408,DB00960,Pindolol,"Partial agonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+409,DB00963,Bromfenac,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+410,DB00966,Telmisartan,Antagonist of Type-1 angiotensin II receptor.
+411,DB00968,Methyldopa,Agonist of Alpha-2A adrenergic receptor.
+412,DB00969,Alosetron,Antagonist of 5-hydroxytryptamine receptor 3A.
+413,DB00975,Dipyridamole,"Inhibitor of cGMP-specific 3',5'-cyclic phosphodiesterase, cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A, cAMP-specific 3',5'-cyclic phosphodiesterase 4A, Equilibrative nucleoside transporter 1, High affinity cAMP-specific and IBMX-insensitive 3',5'-cyclic phosphodiesterase 8B, cGMP-dependent 3',5'-cyclic phosphodiesterase, cAMP-specific 3',5'-cyclic phosphodiesterase 7B, High affinity cAMP-specific and IBMX-insensitive 3',5'-cyclic phosphodiesterase 8A."
+415,DB00982,Isotretinoin,Inhibitor of Retinoic acid receptor beta.
+416,DB00983,Formoterol,Agonist of Beta-2 adrenergic receptor.
+417,DB00987,Cytarabine,Inhibitor of DNA polymerase (alpha/delta/epsilon).
+418,DB00988,Dopamine,Agonist of Beta-1 adrenergic receptor.
+419,DB00989,Rivastigmine,"Inhibitor of Acetylcholinesterase, Cholinesterase."
+420,DB00990,Exemestane,Inhibitor of Aromatase.
+421,DB00991,Oxaprozin,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+425,DB00996,Gabapentin,"Modulator of Voltage-dependent calcium channel subunit alpha-2/delta-1, Voltage-dependent calcium channel subunit alpha-2/delta-2."
+426,DB00997,Doxorubicin,Inhibitor of DNA topoisomerase 2-alpha.
+427,DB00998,Frovatriptan,"Agonist of 5-hydroxytryptamine receptor 1B, 5-hydroxytryptamine receptor 1D."
+428,DB00999,Hydrochlorothiazide,Inhibitor of Solute carrier family 12 member 3.
+429,DB01001,Salbutamol,Agonist of Beta-2 adrenergic receptor.
+430,DB01002,Levobupivacaine,Blocker of Sodium channel protein type 4 subunit alpha.
+433,DB01006,Letrozole,Inhibitor of Aromatase.
+435,DB01009,Ketoprofen,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+436,DB01013,Clobetasol propionate,Agonist of Glucocorticoid receptor.
+437,DB01014,Balsalazide,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1, Arachidonate 5-lipoxygenase. Agonist of Peroxisome proliferator-activated receptor gamma."
+440,DB01018,Guanfacine,Agonist of Alpha-2A adrenergic receptor.
+441,DB01019,Bethanechol,"Agonist of Muscarinic acetylcholine receptor M2, Muscarinic acetylcholine receptor M3."
+442,DB01020,Isosorbide Mononitrate,Activator of Soluble guanylate cyclase.
+443,DB01023,Felodipine,"Blocker of Voltage-dependent L-type calcium channel subunit alpha-1C, Voltage-dependent L-type calcium channel subunit alpha-1D."
+444,DB01029,Irbesartan,Antagonist of Type-1 angiotensin II receptor.
+445,DB01030,Topotecan,"Inhibitor of DNA topoisomerase I, mitochondrial."
+446,DB01033,Mercaptopurine,Inhibitor of Amidophosphoribosyltransferase.
+447,DB01035,Procainamide,Blocker of Sodium channel alpha subunit.
+448,DB01039,Fenofibrate,Agonist of Peroxisome proliferator-activated receptor alpha.
+449,DB01041,Thalidomide,Modulator of Protein cereblon.
+451,DB01043,Memantine,"Negative allosteric modulator of Glutamate receptor ionotropic, NMDA 3A, Glutamate receptor ionotropic, NMDA 1, Glutamate NMDA receptor; GRIN1/GRIN2B, Glutamate NMDA receptor; GRIN1/GRIN2A."
+452,DB01045,Rifampicin,Inhibitor of DNA-directed RNA polymerase subunit beta.
+453,DB01050,Ibuprofen,"Inhibitor of Prostaglandin G/H synthase 2, Prostaglandin G/H synthase 1."
+454,DB01058,Praziquantel,"Blocker of High voltage-activated calcium channel beta subunit CavB1, High voltage-activated calcium channel beta subunit CavB2."
+455,DB01062,Oxybutynin,"Antagonist of Muscarinic acetylcholine receptor M1, Muscarinic acetylcholine receptor M3."
+456,DB01063,Acetophenazine,Antagonist of D(2) dopamine receptor.
+457,DB01064,Isoprenaline,"Agonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+458,DB01067,Glipizide,"Blocker of Sulfonylurea receptor 1, Kir6.2."
+459,DB01068,Clonazepam,Positive allosteric modulator of GABA-A receptor alpha-1/beta-2/gamma-2.
+460,DB01069,Promethazine,Antagonist of Histamine H1 receptor.
+462,DB01072,Atazanavir,Inhibitor of Pol polyprotein.
+464,DB01075,Diphenhydramine,Antagonist of Histamine H1 receptor.
+465,DB01076,Atorvastatin,Inhibitor of 3-hydroxy-3-methylglutaryl-coenzyme A reductase.
+466,DB01080,Vigabatrin,"Inhibitor of 4-aminobutyrate aminotransferase, mitochondrial."
+467,DB01083,Orlistat,"Inhibitor of Pancreatic triacylglycerol lipase, Gastric triacylglycerol lipase."
+468,DB01085,Pilocarpine,Agonist of Muscarinic acetylcholine receptor M3.
+469,DB01086,Benzocaine,"Blocker of Sodium channel protein type 1 subunit alpha, Sodium channel protein type 2 subunit alpha, Sodium channel protein type 3 subunit alpha, Sodium channel protein type 4 subunit alpha, Sodium channel protein type 8 subunit alpha, Sodium channel protein type 9 subunit alpha, Sodium channel protein type 11 subunit alpha, Sodium channel protein type 10 subunit alpha."
+470,DB01088,Iloprost,Agonist of Prostacyclin receptor.
+471,DB01095,Fluvastatin,Inhibitor of 3-hydroxy-3-methylglutaryl-coenzyme A reductase.
+472,DB01098,Rosuvastatin,Inhibitor of 3-hydroxy-3-methylglutaryl-coenzyme A reductase.
+473,DB01099,Flucytosine,Inhibitor of Thymidylate synthase.
+474,DB01101,Capecitabine,Inhibitor of Thymidylate synthase.
+475,DB01104,Sertraline,Inhibitor of Sodium-dependent serotonin transporter.
+476,DB01105,Sibutramine,"Inhibitor of Sodium-dependent serotonin transporter, Sodium-dependent noradrenaline transporter, Sodium-dependent dopamine transporter."
+478,DB01110,Miconazole,Inhibitor of Lanosterol 14-alpha demethylase.
+480,DB01115,Nifedipine,Gating inhibitor of Voltage-dependent L-type calcium channel subunit alpha-1D. Blocker of Voltage-dependent L-type calcium channel subunit alpha-1C.
+481,DB01118,Amiodarone,Blocker of Potassium voltage-gated channel subfamily H member 2.
+482,DB01120,Gliclazide,"Blocker of Sulfonylurea receptor 1, Kir6.2."
+483,DB01122,Ambenonium,Inhibitor of Acetylcholinesterase.
+484,DB01124,Tolbutamide,"Blocker of Sulfonylurea receptor 1, Kir6.2."
+485,DB01125,Anisindione,Inhibitor of Vitamin K-dependent gamma-carboxylase.
+486,DB01128,Bicalutamide,Antagonist of Androgen receptor.
+487,DB01129,Rabeprazole,Inhibitor of Potassium-transporting ATPase.
+488,DB01132,Pioglitazone,Agonist of Peroxisome proliferator-activated receptor gamma.
+490,DB01136,Carvedilol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+491,DB01137,Levofloxacin,"Inhibitor of DNA topoisomerase 4, DNA gyrase."
+492,DB01142,Doxepin,Inhibitor of Sodium-dependent noradrenaline transporter. Antagonist of Histamine H1 receptor.
+494,DB01148,Flavoxate,"Inhibitor of Phosphodiesterase 4, Phosphodiesterase 7, Phosphodiesterase 8."
+495,DB01151,Desipramine,Inhibitor of Sodium-dependent noradrenaline transporter.
+496,DB01156,Bupropion,"Inhibitor of Sodium-dependent noradrenaline transporter, Sodium-dependent dopamine transporter."
+497,DB01157,Trimetrexate,Inhibitor of Dihydrofolate reductase.
+498,DB01161,Chloroprocaine,Blocker of Sodium channel protein type 10 subunit alpha.
+499,DB01162,Terazosin,"Antagonist of Alpha-1A adrenergic receptor, Alpha-1D adrenergic receptor, Alpha-1B adrenergic receptor."
+500,DB01165,Ofloxacin,Inhibitor of DNA gyrase subunit A.
+501,DB01167,Itraconazole,Inhibitor of Lanosterol 14-alpha demethylase.
+502,DB01169,Arsenic trioxide,"Inhibitor of Thioredoxin reductase 1, cytoplasmic."
+503,DB01170,Guanethidine,Substrate of Sodium-dependent noradrenaline transporter.
+504,DB01173,Orphenadrine,"Blocker of Sodium channel protein type 5 subunit alpha, Sodium channel protein type 1 subunit alpha, Sodium channel protein type 4 subunit alpha, Sodium channel protein type 9 subunit alpha, Sodium channel protein type 10 subunit alpha. Antagonist of Histamine H1 receptor."
+506,DB01175,Escitalopram,Inhibitor of Sodium-dependent serotonin transporter.
+507,DB01176,Cyclizine,Antagonist of Histamine H1 receptor.
+508,DB01177,Idarubicin,Inhibitor of DNA topoisomerase 2-alpha.
+510,DB01182,Propafenone,Antagonist of Beta-1 adrenergic receptor. Blocker of Sodium channel protein type 5 subunit alpha.
+511,DB01185,Fluoxymesterone,Agonist of Androgen receptor.
+512,DB01186,Pergolide,"Agonist of D(2) dopamine receptor, D(1A) dopamine receptor."
+514,DB01189,Desflurane,"Opener of Potassium channel subfamily K member 2, Potassium channel subfamily K member 3, Potassium channel subfamily K member 9, Potassium channel subfamily K member 10, Potassium channel subfamily K member 18. Positive modulator of Glycine receptor (alpha-1/beta). Positive allosteric modulator of GABA-A receptor; anion channel."
+515,DB01192,Oxymorphone,"Agonist of Mu-type opioid receptor, Kappa-type opioid receptor, Delta-type opioid receptor."
+516,DB01193,Acebutolol,Antagonist of Beta-1 adrenergic receptor.
+517,DB01194,Brinzolamide,Inhibitor of Carbonic anhydrase 2.
+518,DB01195,Flecainide,Blocker of Sodium channel protein type 5 subunit alpha.
+520,DB01197,Captopril,Inhibitor of Angiotensin-converting enzyme.
+521,DB01200,Bromocriptine,Agonist of D(2) dopamine receptor.
+522,DB01202,Levetiracetam,Modulator of Synaptic vesicle glycoprotein 2A.
+523,DB01203,Nadolol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+524,DB01204,Mitoxantrone,Inhibitor of DNA topoisomerase 2-alpha.
+525,DB01210,Levobunolol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+526,DB01214,Metipranolol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+527,DB01216,Finasteride,"Inhibitor of 3-oxo-5-alpha-steroid 4-dehydrogenase 2, 3-oxo-5-alpha-steroid 4-dehydrogenase 1."
+528,DB01217,Anastrozole,Inhibitor of Aromatase.
+529,DB01219,Dantrolene,"Antagonist of Ryanodine receptor 1, Ryanodine receptor 3."
+530,DB01221,Ketamine,Blocker of Glutamate [NMDA] receptor. Opener of Glutamate receptor ionotropic AMPA.
+531,DB01222,Budesonide,Agonist of Glucocorticoid receptor.
+533,DB01224,Quetiapine,"Antagonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 2A."
+536,DB01229,Paclitaxel,Inhibitor of Tubulin beta.
+537,DB01231,Diphenidol,Antagonist of Muscarinic acetylcholine receptor M1.
+538,DB01232,Saquinavir,Inhibitor of Pol polyprotein.
+539,DB01233,Metoclopramide,"Antagonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 3A. Agonist of 5-hydroxytryptamine receptor 4."
+540,DB01234,Dexamethasone,Agonist of Glucocorticoid receptor.
+542,DB01238,Aripiprazole,"Partial agonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 1A. Antagonist of 5-hydroxytryptamine receptor 2A."
+543,DB01240,Epoprostenol,"Agonist of Prostaglandin E2 receptor EP1 subtype, Prostacyclin receptor."
+544,DB01241,Gemfibrozil,Agonist of Peroxisome proliferator-activated receptor alpha.
+545,DB01242,Clomipramine,"Inhibitor of Sodium-dependent serotonin transporter, Sodium-dependent noradrenaline transporter."
+546,DB01244,Bepridil,"Blocker of Voltage-dependent T-type calcium channel subunit alpha-1H, Voltage-dependent L-type calcium channel subunit alpha-1C, Voltage-dependent L-type calcium channel subunit alpha-1D."
+547,DB01248,Docetaxel,Inhibitor of Tubulin beta.
+548,DB01254,Dasatinib,"Inhibitor of Platelet-derived growth factor receptor beta, Tyrosine-protein kinase ABL1, Mast/stem cell growth factor receptor Kit, Proto-oncogene tyrosine-protein kinase Src, Tyrosine-protein kinase Lck, Tyrosine-protein kinase Yes, Tyrosine-protein kinase Fyn, Ephrin type-A receptor 2."
+549,DB01255,Lisdexamfetamine,"Releasing agent of Sodium-dependent noradrenaline transporter, Sodium-dependent dopamine transporter. Inhibitor of Synaptic vesicular amine transporter."
+551,DB01259,Lapatinib,"Inhibitor of Epidermal growth factor receptor, Receptor tyrosine-protein kinase erbB-2."
+552,DB01260,Desonide,Agonist of Glucocorticoid receptor.
+553,DB01261,Sitagliptin,Inhibitor of Dipeptidyl peptidase 4.
+554,DB01262,Decitabine,"Inhibitor of DNA (cytosine-5)-methyltransferase 1, DNA (cytosine-5)-methyltransferase 3A."
+555,DB01267,Paliperidone,"Antagonist of D(2) dopamine receptor, 5-hydroxytryptamine receptor 2A."
+556,DB01268,Sunitinib,"Inhibitor of Platelet-derived growth factor receptor beta, Mast/stem cell growth factor receptor Kit, Receptor-type tyrosine-protein kinase FLT3, Vascular endothelial growth factor receptor 2, Vascular endothelial growth factor receptor 3, Macrophage colony-stimulating factor 1 receptor, Proto-oncogene tyrosine-protein kinase receptor Ret, Vascular endothelial growth factor receptor 1."
+557,DB01275,Hydralazine,Blocker of Ryanodine receptor 2.
+558,DB01291,Pirbuterol,Agonist of Beta-2 adrenergic receptor.
+560,DB01320,Fosphenytoin,Blocker of Sodium channel protein type 5 subunit alpha.
+561,DB01327,Cefazolin,Inhibitor of Bacterial penicillin-binding protein.
+564,DB01359,Penbutolol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+565,DB01364,Ephedrine,Agonist of Beta-2 adrenergic receptor.
+566,DB01367,Rasagiline,Inhibitor of Amine oxidase [flavin-containing] B.
+569,DB01395,Drospirenone,Antagonist of Mineralocorticoid receptor. Agonist of Progesterone receptor.
+571,DB01400,Neostigmine,Inhibitor of Acetylcholinesterase.
+574,DB01406,Danazol,"Agonist of Androgen receptor, Progesterone receptor."
+575,DB01410,Ciclesonide,Agonist of Glucocorticoid receptor.
+576,DB01427,Amrinone,"Inhibitor of cGMP-inhibited 3',5'-cyclic phosphodiesterase A."
+577,DB01551,Dihydrocodeine,Agonist of Mu-type opioid receptor.
+579,DB01577,Methamphetamine,Inhibitor of Sodium-dependent dopamine transporter.
+580,DB01579,Phendimetrazine,"Inhibitor of Sodium-dependent noradrenaline transporter, Sodium-dependent dopamine transporter."
+581,DB01590,Everolimus,Inhibitor of Peptidyl-prolyl cis-trans isomerase FKBP1A.
+582,DB01623,Thiothixene,Antagonist of D(2) dopamine receptor.
+584,DB02546,Vorinostat,"Inhibitor of Histone deacetylase 2, Histone deacetylase 1, Histone deacetylase 3, Histone deacetylase 6."
+588,DB04844,Tetrabenazine,Inhibitor of Synaptic vesicular amine transporter.
+589,DB04861,Nebivolol,"Antagonist of Beta-1 adrenergic receptor, Beta-2 adrenergic receptor."
+592,DB06287,Temsirolimus,Inhibitor of Peptidyl-prolyl cis-trans isomerase FKBP1A.

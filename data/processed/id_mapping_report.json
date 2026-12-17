@@ -1,0 +1,20 @@
+{
+  "mode": "identity",
+  "n_drugs": 593,
+  "n_diseases": 313,
+  "n_associations": 1933,
+  "first_drugs": [
+    "DB00007",
+    "DB00010",
+    "DB00014",
+    "DB00017",
+    "DB00035"
+  ],
+  "first_diseases": [
+    "D102100",
+    "D102300",
+    "D102400",
+    "D102500",
+    "D103100"
+  ]
+}

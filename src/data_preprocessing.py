@@ -74,6 +74,20 @@ def clean_similarity(S):
     return cleaned, float(np.abs(cleaned - S).max())
 
 
+def keep_existing_ids(new_table, path, columns):
+    """Daha önce doldurulmuş kimlik sütunlarını (örn. drugbank_id) korur.
+
+    Bu betik yeniden çalıştırıldığında attach_ids.py'nin yazdığı kimlikler silinmesin diye.
+    """
+    if path.exists():
+        old = pd.read_csv(path, dtype=str, keep_default_na=False)
+        if len(old) == len(new_table):
+            for column in columns:
+                if column in old.columns:
+                    new_table[column] = old[column].values
+    return new_table
+
+
 # ---------------------------------------------------------------------------
 # 2) Çapraz doğrulama bölmeleri
 # ---------------------------------------------------------------------------
@@ -176,6 +190,9 @@ def main():
         "name": "",
         "degree": assoc.sum(axis=0),
     })
+
+    drug_index = keep_existing_ids(drug_index, PROCESSED_DIR / "drug_index.csv", ["drugbank_id", "name"])
+    disease_index = keep_existing_ids(disease_index, PROCESSED_DIR / "disease_index.csv", ["omim_id", "name"])
 
     print("\n=== 10-fold bölmeler üretiliyor ===")
     splits = make_splits(assoc)

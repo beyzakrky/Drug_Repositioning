@@ -1,0 +1,130 @@
+idx,drugbank_id,drugbank_name,reason
+0,DB00007,,DrugBank tablosunda ad yok
+1,DB00010,,DrugBank tablosunda ad yok
+3,DB00017,,DrugBank tablosunda ad yok
+5,DB00067,,DrugBank tablosunda ad yok
+6,DB00091,Cyclosporine,DrugCentral'da bu adla MoA yok
+8,DB00114,,DrugBank tablosunda ad yok
+9,DB00115,Cyanocobalamin,DrugCentral'da bu adla MoA yok
+10,DB00122,Choline,DrugCentral'da bu adla MoA yok
+11,DB00125,L-Arginine,DrugCentral'da bu adla MoA yok
+12,DB00126,Vitamin C,DrugCentral'da bu adla MoA yok
+13,DB00131,Adenosine monophosphate,DrugCentral'da bu adla MoA yok
+15,DB00140,Riboflavin,DrugCentral'da bu adla MoA yok
+17,DB00160,L-Alanine,DrugCentral'da bu adla MoA yok
+18,DB00162,Vitamin A,DrugCentral'da bu adla MoA yok
+19,DB00163,Vitamin E,DrugCentral'da bu adla MoA yok
+20,DB00165,Pyridoxine,DrugCentral'da bu adla MoA yok
+21,DB00167,L-Isoleucine,DrugCentral'da bu adla MoA yok
+22,DB00169,Cholecalciferol,DrugCentral'da bu adla MoA yok
+27,DB00179,Masoprocol,DrugCentral'da bu adla MoA yok
+30,DB00182,Amphetamine,DrugCentral'da bu adla MoA yok
+38,DB00199,Erythromycin,DrugCentral'da bu adla MoA yok
+47,DB00214,Torasemide,DrugCentral'da bu adla MoA yok
+56,DB00232,Methyclothiazide,DrugCentral'da bu adla MoA yok
+57,DB00240,Alclometasone,DrugCentral'da bu adla MoA yok
+59,DB00242,Cladribine,DrugCentral'da bu adla MoA yok
+72,DB00275,Olmesartan,DrugCentral'da bu adla MoA yok
+78,DB00282,Pamidronate,DrugCentral'da bu adla MoA yok
+84,DB00290,Bleomycin,DrugCentral'da bu adla MoA yok
+89,DB00305,Mitomycin,DrugCentral'da bu adla MoA yok
+91,DB00308,Ibutilide,DrugCentral'da bu adla MoA yok
+92,DB00310,Chlorthalidone,DrugCentral'da bu adla MoA yok
+95,DB00316,Acetaminophen,DrugCentral'da bu adla MoA yok
+105,DB00332,Ipratropium bromide,DrugCentral'da bu adla MoA yok
+111,DB00342,,DrugBank tablosunda ad yok
+116,DB00352,Tioguanine,DrugCentral'da bu adla MoA yok
+132,DB00380,Dexrazoxane,DrugCentral'da bu adla MoA yok
+134,DB00382,,DrugBank tablosunda ad yok
+141,DB00394,Beclomethasone,DrugCentral'da bu adla MoA yok
+145,DB00399,Zoledronate,DrugCentral'da bu adla MoA yok
+148,DB00407,Ardeparin,DrugCentral'da bu adla MoA yok
+152,DB00414,,DrugBank tablosunda ad yok
+157,DB00428,Streptozocin,DrugCentral'da bu adla MoA yok
+166,DB00445,Epirubicin,DrugCentral'da bu adla MoA yok
+168,DB00449,Dipivefrin,DrugCentral'da bu adla MoA yok
+174,DB00464,Sodium Tetradecyl Sulfate,DrugCentral'da bu adla MoA yok
+176,DB00468,Quinine,DrugCentral'da bu adla MoA yok
+198,DB00510,,DrugBank tablosunda ad yok
+199,DB00514,Dextromethorphan,DrugCentral'da bu adla MoA yok
+200,DB00515,Cisplatin,DrugCentral'da bu adla MoA yok
+207,DB00532,,DrugBank tablosunda ad yok
+208,DB00533,,DrugBank tablosunda ad yok
+218,DB00548,Azelaic Acid,DrugCentral'da bu adla MoA yok
+228,DB00569,Fondaparinux sodium,DrugCentral'da bu adla MoA yok
+234,DB00580,,DrugBank tablosunda ad yok
+235,DB00583,L-Carnitine,DrugCentral'da bu adla MoA yok
+244,DB00596,Halobetasol Propionate,DrugCentral'da bu adla MoA yok
+246,DB00603,Medroxyprogesterone Acetate,DrugCentral'da bu adla MoA yok
+249,DB00608,Chloroquine,DrugCentral'da bu adla MoA yok
+257,DB00627,Niacin,DrugCentral'da bu adla MoA yok
+258,DB00630,Alendronate,DrugCentral'da bu adla MoA yok
+268,DB00650,Leucovorin,DrugCentral'da bu adla MoA yok
+269,DB00651,Dyphylline,DrugCentral'da bu adla MoA yok
+271,DB00653,Magnesium Sulfate,DrugCentral'da bu adla MoA yok
+285,DB00686,Pentosan Polysulfate,DrugCentral'da bu adla MoA yok
+286,DB00687,Fludrocortisone,DrugCentral'da bu adla MoA yok
+294,DB00706,Tamsulosin,DrugCentral'da bu adla MoA yok
+295,DB00707,Porfimer,DrugCentral'da bu adla MoA yok
+296,DB00710,Ibandronate,DrugCentral'da bu adla MoA yok
+300,DB00716,Nedocromil,DrugCentral'da bu adla MoA yok
+301,DB00717,Norethindrone,DrugCentral'da bu adla MoA yok
+305,DB00727,Nitroglycerin,DrugCentral'da bu adla MoA yok
+320,DB00759,Tetracycline,DrugCentral'da bu adla MoA yok
+322,DB00763,Methimazole,DrugCentral'da bu adla MoA yok
+323,DB00764,Mometasone,DrugCentral'da bu adla MoA yok
+324,DB00765,Metyrosine,DrugCentral'da bu adla MoA yok
+325,DB00767,,DrugBank tablosunda ad yok
+331,DB00787,Aciclovir,DrugCentral'da bu adla MoA yok
+336,DB00796,Candesartan,DrugCentral'da bu adla MoA yok
+338,DB00804,Dicyclomine,DrugCentral'da bu adla MoA yok
+353,DB00846,Flurandrenolide,DrugCentral'da bu adla MoA yok
+354,DB00848,,DrugBank tablosunda ad yok
+355,DB00851,Dacarbazine,DrugCentral'da bu adla MoA yok
+357,DB00853,Temozolomide,DrugCentral'da bu adla MoA yok
+363,DB00868,Benzonatate,DrugCentral'da bu adla MoA yok
+371,DB00884,Risedronate,DrugCentral'da bu adla MoA yok
+374,DB00898,Ethanol,DrugCentral'da bu adla MoA yok
+376,DB00901,,DrugBank tablosunda ad yok
+395,DB00936,Salicylic acid,DrugCentral'da bu adla MoA yok
+406,DB00958,Carboplatin,DrugCentral'da bu adla MoA yok
+414,DB00977,Ethinyl Estradiol,DrugCentral'da bu adla MoA yok
+422,DB00992,Methyl aminolevulinate,DrugCentral'da bu adla MoA yok
+423,DB00993,Azathioprine,DrugCentral'da bu adla MoA yok
+424,DB00995,Auranofin,DrugCentral'da bu adla MoA yok
+431,DB01003,Cromoglicic acid,DrugCentral'da bu adla MoA yok
+432,DB01005,Hydroxyurea,DrugCentral'da bu adla MoA yok
+434,DB01008,Busulfan,DrugCentral'da bu adla MoA yok
+438,DB01016,Glyburide,DrugCentral'da bu adla MoA yok
+439,DB01017,Minocycline,DrugCentral'da bu adla MoA yok
+450,DB01042,Melphalan,DrugCentral'da bu adla MoA yok
+461,DB01070,Dihydrotachysterol,DrugCentral'da bu adla MoA yok
+463,DB01073,Fludarabine,DrugCentral'da bu adla MoA yok
+477,DB01109,,DrugBank tablosunda ad yok
+479,DB01113,Papaverine,DrugCentral'da bu adla MoA yok
+489,DB01133,Tiludronate,DrugCentral'da bu adla MoA yok
+493,DB01143,Amifostine,DrugCentral'da bu adla MoA yok
+505,DB01174,Phenobarbital,DrugCentral'da bu adla MoA yok
+509,DB01181,Ifosfamide,DrugCentral'da bu adla MoA yok
+513,DB01188,Ciclopirox,DrugCentral'da bu adla MoA yok
+519,DB01196,Estramustine,DrugCentral'da bu adla MoA yok
+532,DB01223,Aminophylline,DrugCentral'da bu adla MoA yok
+534,DB01225,Enoxaparin,DrugCentral'da bu adla MoA yok
+535,DB01228,Encainide,DrugCentral'da bu adla MoA yok
+541,DB01235,L-DOPA,DrugCentral'da bu adla MoA yok
+550,DB01258,,DrugBank tablosunda ad yok
+559,DB01296,Glucosamine,DrugCentral'da bu adla MoA yok
+562,DB01351,Amobarbital,DrugCentral'da bu adla MoA yok
+563,DB01356,Lithium,DrugCentral'da bu adla MoA yok
+567,DB01378,,DrugBank tablosunda ad yok
+568,DB01394,Colchicine,DrugCentral'da bu adla MoA yok
+570,DB01399,Salsalate,DrugCentral'da bu adla MoA yok
+572,DB01402,,DrugBank tablosunda ad yok
+573,DB01403,Methotrimeprazine,DrugCentral'da bu adla MoA yok
+578,DB01576,Dextroamphetamine,DrugCentral'da bu adla MoA yok
+583,DB01677,,DrugBank tablosunda ad yok
+585,DB03796,,DrugBank tablosunda ad yok
+586,DB03904,,DrugBank tablosunda ad yok
+587,DB04272,,DrugBank tablosunda ad yok
+590,DB05259,,DrugBank tablosunda ad yok
+591,DB06285,,DrugBank tablosunda ad yok

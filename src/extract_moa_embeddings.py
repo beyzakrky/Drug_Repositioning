@@ -6,7 +6,9 @@ Akış:  MoA metni -> önceden eğitilmiş biyomedikal BERT -> sabit boyutlu vek
 
 BERT sıfırdan eğitilmez; yalnızca metni sayıya çeviren hazır model kullanılır.
 
-ÖN KOŞUL: MoA metinleri bu projede YOK, sizin sağlamanız gerekir.
+ÖN KOŞUL: MoA metinleri bu projede YOK. DrugCentral'dan üretmek için:
+  python src/build_moa_from_drugcentral.py     (drug_moa.csv'yi otomatik oluşturur)
+DrugBank kullanacaksanız elle hazırlama adımları:
   1) Şablon üret:   python src/extract_moa_embeddings.py --make-template
   2) data/raw/moa/drug_moa_template.csv içindeki drugbank_id / name / moa_text
      sütunlarını doldurup data/raw/moa/drug_moa.csv olarak kaydedin.

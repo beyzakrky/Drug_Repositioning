@@ -1,0 +1,19 @@
+{
+  "variant": "baseline",
+  "k": 10,
+  "hidden": 128,
+  "layers": 2,
+  "dropout": 0.2,
+  "lr": 0.005,
+  "weight_decay": 1e-05,
+  "epochs": 100,
+  "neg_ratio": 5,
+  "layer_agg": "attention",
+  "use_moa": false,
+  "ssl": false,
+  "ssl_weight": 0.1,
+  "tau": 0.5,
+  "edge_drop": 0.2,
+  "feat_mask": 0.2,
+  "sup_aug": false
+}
